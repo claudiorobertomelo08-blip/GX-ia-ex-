@@ -1,6 +1,6 @@
 # 00 — Índice, estado do projeto e como ler
 
-> GX-IA-EX — Inteligência Própria · Documentação integral · 25/12/2026. Produzida na continuidade autorizada pelo fundador após a Missão 01 (estudo, revisão, complemento funcional/econômico e auditoria independente realizada). Estado: **auditoria técnica independente realizada e harmonização final incorporada em 25/12/2026**; documentação aguardando avaliação e decisão do fundador sobre a próxima etapa. Nada programado, instalado, contratado ou gasto; GitHub não modificado nesta fase.
+> GX-IA-EX — Inteligência Própria · Documentação integral · 25/12/2026. Produzida na continuidade autorizada pelo fundador após a Missão 01 (estudo, revisão, complemento funcional/econômico e auditoria independente realizada). Estado: **pacote documental aprovado pelo fundador, transferido e conferido no repositório oficial GitHub**. Transferência registrada no commit `5077ba06232f7ec6d66b974093106cab2f9795eb`; este repositório é o registro oficial versionado da documentação. Nada programado, instalado, contratado ou gasto; a aprovação documental e a transferência não autorizam desenvolvimento ou entrada em produção.
 
 ## O que é este pacote
 
@@ -56,4 +56,4 @@ Regras de negócio **RN-GX-01–163**, critérios de aceitação **CA-GX-01–16
 
 ## Histórico e método
 
-Missão 01 (estudo das referências, revisão com pilares, complemento funcional/econômico, harmonização) preservada como histórico no projeto; este pacote é a produção integral autorizada em 25/12/2026. Método: Muse documenta no Notion → ChatGPT audita independentemente → Muse corrige → fundador avalia e aprova → só depois GitHub; desenvolvimento somente com autorização expressa.
+Missão 01 (estudo das referências, revisão com pilares, complemento funcional/econômico, harmonização) preservada como histórico no projeto; este pacote é a produção integral autorizada em 25/12/2026. Método documental: Muse documenta no Notion → ChatGPT audita independentemente → Muse corrige → fundador avalia e aprova → transferência para o GitHub oficial, com leitura de volta e registro versionado. O Notion preserva a concepção e o histórico; o GitHub é o espelho oficial versionado do pacote aprovado. Desenvolvimento, instalação, integração e entrada em produção continuam dependendo de autorização expressa do fundador.
