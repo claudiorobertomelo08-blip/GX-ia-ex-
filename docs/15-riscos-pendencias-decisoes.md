@@ -253,3 +253,13 @@ Cap. 00 (estado/como ler), 01–02 (identidade/limites), 03–05 (arquitetura,
 núcleo, pilares), 06–07 (memória/ferramentas), 08–09 (segurança/permissões),
 10–12 (contratos/auditoria/falhas), 13 (operação/custos), 14 (testes/
 aceitação), 16 (preparação para desenvolvimento). Fontes: anexo-fontes.md.
+
+
+## 5.2 Decisões aprovadas pelo fundador em 25/12/2026 [DECISÃO CONSOLIDADA]
+
+O fundador aprovou as diretrizes e propostas técnicas registradas integralmente em **[18 — Registro de decisões aprovadas pelo fundador](18-registro-decisoes-aprovadas-fundador-2026-12-25.md)**. Esse registro é complementar a este capítulo e prevalece para classificar as deliberações nele descritas; não autoriza implementação nem alteração de produtos.
+
+**Resoluções:** P-GX-03 (saída externa de dados), P-GX-05 (sem memória persistente no início), P-GX-10 (manter Ollama e Qwen 3:8B salvo evidência e nova decisão), P-GX-11 (sem monitoramento contínuo padrão) foram consolidadas. P-GX-12 teve a autoridade funcional de segurança consolidada, permanecendo pendentes o nome e a atribuição organizacional. P-GX-04 teve as três classes gerais de ação consolidadas, mantendo pendente o catálogo por ferramenta/tarefa. P-GX-06 teve o método de qualidade por tarefa/risco consolidado, mantendo pendentes os limiares concretos. P-GX-07 recebeu a diretriz de usar dados sintéticos/mascarados até validação jurídica; a validação efetiva permanece pendente. P-GX-08 recebeu método de estudo por medições e menor TCO; medições permanecem pendentes. P-GX-02 foi delimitada: ARKA EX é referência inicial de estudo e validação controlada, não implantação nem alteração autorizada. P-GX-01 e P-GX-09 permanecem abertas.
+
+**Diretriz econômica transversal:** buscar o menor custo total possível sem comprometer segurança, privacidade, confiabilidade, qualidade ou conformidade. Nenhuma contratação ou despesa está autorizada.
+
