@@ -34,6 +34,8 @@ Regras de negócio **RN-GX-01–163**, critérios de aceitação **CA-GX-01–16
 
 ## Índice dos capítulos
 
+| 18 | Registro de decisões aprovadas pelo fundador (25/12/2026) | Deliberações sobre pendências, diretriz econômica e ARKA EX como referência controlada |
+
 | Cap. | Título | O que responde |
 |---|---|---|
 | 01 | Identidade, propósito e princípios | O que é, finalidade, o que não é, princípios, glossário |
