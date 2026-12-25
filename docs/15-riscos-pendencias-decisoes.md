@@ -263,3 +263,6 @@ O fundador aprovou as diretrizes e propostas técnicas registradas integralmente
 
 **Diretriz econômica transversal:** buscar o menor custo total possível sem comprometer segurança, privacidade, confiabilidade, qualidade ou conformidade. Nenhuma contratação ou despesa está autorizada.
 
+
+
+**Integração reutilizável aprovada em 25/12/2026:** a GX-IA-EX terá uma interface central segura e versionada e cada produto consumidor terá seu próprio adaptador, com contexto mínimo autorizado, resposta tipada e degradação sem IA. ARKA EX é referência inicial de estudo/validação controlada, não implantação nem alteração autorizada. O contrato concreto e cada adaptador dependem de desenvolvimento autorizado e aprovação específica do fundador. Ver capítulo 10, seção 13, e registro 18, seção 14.
