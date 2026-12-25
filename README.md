@@ -32,6 +32,7 @@ Comece pelo [índice e como ler](docs/00-indice-estado-como-ler.md) e siga os ca
 | [15 — Riscos, pendências e decisões](docs/15-riscos-pendencias-decisoes.md) | Decisões, pendências do fundador e riscos |
 | [16 — Preparação para desenvolvimento](docs/16-preparacao-desenvolvimento.md) | Plano de implementação por etapas e portões |
 | [17 — Anexo de fontes classificadas](docs/17-anexo-fontes-classificadas.md) | Fontes, licenças e níveis de verificação |
+| [18 — Registro de decisões aprovadas](docs/18-registro-decisoes-aprovadas-fundador-2026-12-25.md) | Deliberações do fundador, diretriz econômica e ARKA EX como referência controlada |
 
 O registro desta transferência está em [docs/registro-de-transferencia.md](docs/registro-de-transferencia.md).
 
