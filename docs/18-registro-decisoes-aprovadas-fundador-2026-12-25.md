@@ -81,3 +81,10 @@ P-GX-09 permanece separada: estudo de custo não é autorização de gasto. Qual
 
 Este registro consolida decisões documentais. **Não autoriza início de programação, contratação, instalação, acesso a dados reais, integração com ARKA EX, mudança de código/infraestrutura de qualquer produto ou entrada em produção.** Cada uma dessas etapas exige autorização específica do fundador, respeitando os portões e critérios do capítulo 16.
 
+
+
+## 14. Integração dos produtos consumidores — princípio arquitetural [DECISÃO CONSOLIDADA]
+
+A GX-IA-EX será uma inteligência central independente. Cada produto que vier a utilizá-la receberá um adaptador próprio, construído sobre uma interface central segura e versionada. O adaptador transmitirá somente o contexto mínimo autorizado e receberá respostas tipadas; o produto consumidor manterá sua lógica, seus dados e sua autoridade de negócio. A integração deverá ser reutilizável, modular e orientada ao menor custo total possível, sem comprometer segurança, privacidade, qualidade ou confiabilidade.
+
+O ARKA EX é a primeira referência para estudo e validação controlada, não uma autorização de integração ou alteração. Nenhum produto está autorizado por esta decisão a receber mudanças de código, banco, infraestrutura, credenciais ou fluxos. Cada adaptação, teste conectado e entrada em produção exigirá plano específico e autorização expressa do fundador. O contrato concreto e os adaptadores serão implementados somente na etapa de desenvolvimento autorizada.
