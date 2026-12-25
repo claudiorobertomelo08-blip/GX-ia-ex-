@@ -352,3 +352,22 @@ O contrato do produto consumidor é com a central GX-IA-EX, por interface segura
 | 16 | Esquema executável e modelo físico em etapa autorizada |
 
 Fontes: Missão 01 — `07-complemento-visao-funcional-economica.md`, `04-pilares-ollama-qwen.md`, `01-sintese-e-separacao.md` (refs. 1, 2 e 5), `03-indice-plano-e-questoes.md` (questões 1 e 6) e `pesquisa-tecnica-externa.md` (observabilidade/custos, lida em 25/12/2026). Nenhuma fonte web nova foi necessária.
+
+
+## 13. Diretriz aprovada: integração reutilizável por adaptador de produto [DECISÃO CONSOLIDADA — 25/12/2026]
+
+O fundador aprovou o princípio de que a GX-IA-EX permanece uma inteligência central independente e que cada produto consumidor deverá receber somente as adaptações necessárias para solicitar e utilizar suas capacidades com segurança.
+
+- A GX-IA-EX mantém uma porta/interface central, segura e versionada; não se cria uma integração paralela para cada funcionalidade.
+- Cada produto consumidor terá um adaptador próprio, isolando os detalhes do contrato e evitando acoplamento aos componentes internos, ao runtime ou ao modelo da GX-IA-EX.
+- O adaptador envia apenas contexto mínimo, classificado e autorizado para a finalidade aprovada; recebe resposta tipada, com estado, proveniência e incertezas.
+- O próprio produto decide como apresentar a resposta e mantém sua lógica, dados e autoridade de negócio. A GX-IA-EX não ganha acesso direto ao banco nem autoridade para modificar o produto.
+- Cada operação deve possuir ficha do consumidor, permissões, critérios de qualidade, tratamento de erros, limites e degradação sem IA.
+- A indisponibilidade da inteligência não pode interromper as funções essenciais do produto.
+- A implementação do adaptador exige análise e autorização específica para cada produto. A diretriz arquitetural não autoriza alterações de código, banco, infraestrutura, credenciais, fluxos ou produção de nenhum produto.
+
+**Economia:** reutilizar a porta e o padrão de integração, construindo apenas o adaptador e as operações realmente necessárias em cada produto, é a direção preferencial de menor custo total. Não se deve antecipar integração nem construir conectores sem finalidade aprovada.
+
+**ARKA EX:** permanece o primeiro produto de referência para estudo e validação controlada. Isso não o torna parte da GX-IA-EX nem autoriza sua alteração ou integração. Qualquer conexão real, inclusive em produção, depende de plano e autorização específica do fundador.
+
+O contrato executável, os esquemas, a ficha concreta e o adaptador de cada produto permanecem artefatos da etapa de desenvolvimento autorizada; esta decisão consolida o princípio arquitetural, não declara implementação existente.
